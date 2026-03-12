@@ -31,7 +31,7 @@ Siga este passo a passo detalhado para rodar o projeto em sua máquina:
 
 2. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/seu-usuario/nome-do-projeto.git](https://github.com/seu-usuario/nome-do-projeto.git)
+   git clone https://github.com/seu-usuario/nome-do-projeto.git
    cd nome-do-projeto
 
 ```
