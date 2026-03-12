@@ -1,33 +1,28 @@
-# 🚀 Nome do Projeto
+# 🛠️ Sistema Helpdesk - Gestão de Chamados
 
 <div align="center">
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 </div>
 
 ---
 
 ## 📝 Sobre o Projeto
-Breve descrição do seu projeto. **Dica:** Responda aqui: qual problema você resolveu? Quais técnicas você utilizou para resolver? O que esse projeto demonstra sobre o seu nível técnico atual?
-
-## 🎯 Objetivo
-O objetivo principal deste projeto é [ex: aprofundar conhecimentos em autenticação com Laravel / integrar automação com Python / estruturar banco de dados relacional].
+Este projeto foi desenvolvido com o objetivo de consolidar conhecimentos em arquitetura MVC (Model-View-Controller) utilizando o framework Laravel. O foco principal foi implementar operações CRUD completas, manipular fluxos de dados, realizar migrações de banco de dados (MySQL) e aplicar boas práticas de desenvolvimento web para criar uma aplicação escalável e segura.
 
 ## 🛠 Tecnologias Principais
 * **Back-end:** PHP 8.x, Laravel Framework
-* **Scripts/Automação:** Python
 * **Banco de Dados:** MySQL
-* **Frontend:** HTML5, CSS3 (Bootstrap/Tailwind)
-* **Ferramentas:** Git, Composer, Docker (se estiver usando)
+* **Frontend:** HTML5, CSS3 (Bootstrap)
+
 
 ## 📦 Como Instalar e Executar
 Siga este passo a passo detalhado para rodar o projeto em sua máquina:
 
 1. **Pré-requisitos:**
    - Ter o PHP e Composer instalados.
-   - Ter um servidor MySQL (ex: XAMPP ou Docker).
+   - Ter um servidor MySQL (Laragon).
 
 2. **Clone o repositório:**
    ```bash
@@ -71,14 +66,9 @@ php artisan serve
 
 * [x] Autenticação de Usuários
 * [x] CRUD completo (Create, Read, Update, Delete)
-* [ ] Integração com API externa
-* [ ] Relatórios em PDF
 
-## 🚀 Próximos Passos
 
-O que você pretende implementar no futuro para tornar este projeto ainda mais robusto? (Isso demonstra visão de futuro).
 
-## 👨‍💻 Autor
 
-Feito com dedicação por **[Seu Nome]**.
-[LinkedIn](https://www.google.com/search?q=https://linkedin.com/in/seu-perfil) | [Portfólio](https://seu-site.com)
+Feito com dedicação por **Elaine Silva**.
+[LinkedIn](https://www.linkedin.com/in/elaine-barbosa-49a946369)
